@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: energetic-hodgkin-efdeb4754c-srv
+spec:
+  selector:
+    app: energetic-hodgkin-efdeb4754c
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
